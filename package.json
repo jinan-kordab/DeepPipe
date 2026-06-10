@@ -1,0 +1,20 @@
+{
+  "name": "deeppipe-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "DeepPipe demo app (frontend + server) that consumes the published @kordabjinan/deeppipe engine from npm.",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server/server.mjs",
+    "serve": "node server/server.mjs",
+    "smoke": "node scripts/smoke-test.mjs",
+    "pdf-test": "node scripts/pdf-test.mjs",
+    "chat-test": "node scripts/chat-test.mjs"
+  },
+  "dependencies": {
+    "@kordabjinan/deeppipe": "^0.1.0"
+  }
+}

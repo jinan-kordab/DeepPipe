@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Runtime data (persisted index)
+data/
+
+# Local configuration & secrets
+.env
+.env.local
+
+# Logs
+*.log
