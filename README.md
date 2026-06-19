@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/92cc25b5-35d1-46fa-b2b0-070351dfdaba
+
 <!-- DeepPipe — Document Ingestion & AI Search Pipeline - Copyright © Jinan Kordab 2026 -->
 
 # DeepPipe
@@ -13,15 +17,6 @@
 [![TypeScript](https://img.shields.io/badge/built%20with-TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](#-licensing)
 
----
-
-## Demo
-
-<video src="https://github.com/jinan-kordab/DeepPipe/blob/main/video.mp4" controls width="100%">
-  <a href="https://github.com/jinan-kordab/DeepPipe/blob/main/video.mp4">Watch the demo video</a>
-</video>
-
----
 
 ## Overview
 
