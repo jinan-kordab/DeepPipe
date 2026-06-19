@@ -15,6 +15,14 @@
 
 ---
 
+## Demo
+
+<video src="https://github.com/jinan-kordab/DeepPipe/blob/main/video.mp4" controls width="100%">
+  <a href="https://github.com/jinan-kordab/DeepPipe/blob/main/video.mp4">Watch the demo video</a>
+</video>
+
+---
+
 ## Overview
 
 **DeepPipe** is a self-contained system for **ingesting documents**, performing
@@ -291,8 +299,7 @@ When a new version of the engine is published, bump the dependency in
 
 - **Copyright © 2026 Jinan Kordab.** DeepPipe — including this application and
   the `@kordabjinan/deeppipe` engine — is the original work of Jinan Kordab.
-- The engine package is distributed under the **MIT License**.
-- Every source file carries the copyright header
+- The engine package is distributed under the **MIT License**.\r\n- Every source file carries the copyright header
   *"DeepPipe — Document Ingestion & AI Search Pipeline - Copyright © Jinan Kordab 2026."*
 
 Authored by **Jinan Kordab**.
